@@ -1,0 +1,13 @@
+# Deny script execution inside the uploads directory.
+# Defense-in-depth: uploaded files should never be executed by the web server.
+# (Applies to Apache/httpd; the built-in PHP dev server ignores this file but
+#  application-level MIME validation also prevents stored .php execution.)
+
+Options -Indexes -ExecCGI
+
+<FilesMatch "\.(php|php3|php4|php5|php7|php8|phtml|phar|pl|py|cgi|sh|asp|aspx|jsp)$">
+    Require all denied
+</FilesMatch>
+
+RemoveHandler .php .phtml .php3 .php4 .php5 .php7 .php8
+RemoveType .php .phtml
