@@ -39,7 +39,7 @@ nestly/
 ## Getting Started
 
 ```bash
-git clone https://github.com/codebyhweb/nestly
+git clone https://github.com/codebyhweb/Nestly
 ```
 
 ```
