@@ -32,7 +32,7 @@ $this->title = 'Careers';
         </nav>
         <h1 class="text-5xl lg:text-7xl font-bold mb-6 text-white tracking-tight">Build the future of Tech.</h1>
         <p class="text-white/60 text-xl lg:text-2xl max-w-2xl mx-auto leading-relaxed">
-            Join the incredible team at H-Web Technologies innovating the African real estate and escrow ecosystem.
+            Join the incredible team at  innovating the African real estate and escrow ecosystem.
         </p>
     </div>
 </section>
@@ -43,7 +43,7 @@ $this->title = 'Careers';
         <div class="p-10 lg:p-16 relative bg-light-surface border-r border-gray-100 flex flex-col justify-center">
             <h3 class="text-3xl font-bold text-dark mb-6">We don't do boring.</h3>
             <p class="text-dark/60 leading-relaxed mb-6 text-lg">
-                At H-Web Technologies, our flagship product Nestly is aggressively revolutionizing an industry plagued by antiquated models. We value raw engineering power, design integrity, and massive emotional empathy for our users.
+                At , our flagship product Nestly is aggressively revolutionizing an industry plagued by antiquated models. We value raw engineering power, design integrity, and massive emotional empathy for our users.
             </p>
             <p class="text-dark/60 leading-relaxed text-lg">
                 If you thrive in high-stakes environments where your deployed code actually stops fraud and impacts housing, this is your place.
@@ -59,7 +59,7 @@ $this->title = 'Careers';
 <!-- 3. CORE VALUES GRID -->
 <section class="py-20 lg:py-24 bg-white border-y border-gray-100">
     <div class="max-w-7xl mx-auto px-6 text-center">
-        <h2 class="text-3xl lg:text-4xl font-bold text-dark tracking-tight mb-16">The H-Web Ethos</h2>
+        <h2 class="text-3xl lg:text-4xl font-bold text-dark tracking-tight mb-16">The Our Ethos</h2>
         
         <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
             <div class="p-6">

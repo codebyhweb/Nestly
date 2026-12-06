@@ -73,7 +73,7 @@ $this->title = 'Terms of Service';
                             <span class="w-8 h-8 bg-dark text-white text-sm rounded-full flex items-center justify-center">1</span>
                             Acceptance of Terms & Eligibility
                         </h2>
-                        <p>By creating an account on Nestly (whether as a Renter, Roommate Seeker, or Agent), you form a legally binding contract with H-Web Technologies Limited. You represent that you are at least 18 years of age and have the legal capacity to enter into this agreement. If you are under 18, you may only use the platform with the consent and supervision of a parent or legal guardian. If you do not agree to these terms, you must immediately cease use of the platform and delete your account.</p>
+                        <p>By creating an account on Nestly (whether as a Renter, Roommate Seeker, or Agent), you form a legally binding contract with . You represent that you are at least 18 years of age and have the legal capacity to enter into this agreement. If you are under 18, you may only use the platform with the consent and supervision of a parent or legal guardian. If you do not agree to these terms, you must immediately cease use of the platform and delete your account.</p>
                     </section>
 
                     <section id="escrow" class="scroll-mt-32 mb-16">
@@ -138,7 +138,7 @@ $this->title = 'Terms of Service';
                             <span class="w-8 h-8 bg-dark text-white text-sm rounded-full flex items-center justify-center">6</span>
                             Limitation of Liability
                         </h2>
-                        <p>While Nestly provides the verification layer and escrow structure, we are not the landlord, property owner, or roommate. H-Web Technologies Limited will not be held liable for damages, injuries, or losses incurred during physical property viewings, resulting from signed tenancy agreements negotiated off the platform, or arising from interactions with other users.</p>
+                        <p>While Nestly provides the verification layer and escrow structure, we are not the landlord, property owner, or roommate.  will not be held liable for damages, injuries, or losses incurred during physical property viewings, resulting from signed tenancy agreements negotiated off the platform, or arising from interactions with other users.</p>
                         <p>The platform is provided "as is" without warranties of any kind, either express or implied. We do not guarantee that the platform will always be available or error-free.</p>
                     </section>
                     

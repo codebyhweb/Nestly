@@ -119,9 +119,9 @@ $this->title = 'About Us';
             <!-- Company Info -->
             <div class="flex flex-col justify-center">
                 <span class="inline-block px-4 py-1.5 bg-primary/10 text-primary font-bold text-sm tracking-widest uppercase mb-6 rounded-full w-max">The Company</span>
-                <h3 class="text-4xl lg:text-5xl font-bold mb-6 text-dark tracking-tight">H-Web Technologies Limited</h3>
+                <h3 class="text-4xl lg:text-5xl font-bold mb-6 text-dark tracking-tight">The Nestly Team</h3>
                 <p class="text-dark/70 text-lg lg:text-xl leading-relaxed mb-10">
-                    Nestly is proudly built and maintained by H-Web Technologies Limited — a Nigerian tech powerhouse focused on building impactful digital platforms that solve real-world infrastructural problems.
+                    Nestly is proudly built and maintained by a dedicated independent team focused on building impactful digital platforms that solve real-world infrastructural problems.
                 </p>
                 <div class="flex items-center gap-4 text-sm font-bold text-primary flex-wrap">
                     <span class="bg-primary/5 px-4 py-2 rounded-nestly border border-primary/10">Registered in Nigeria</span>

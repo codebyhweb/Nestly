@@ -467,7 +467,7 @@ $isHome = $_SERVER['REQUEST_URI'] === '/';
             </div>
 
             <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-white/40 font-medium">
-                <p>&copy; <?= date('Y') ?> Nestly (H-Web Technologies Limited). All rights reserved.</p>
+                <p>&copy; <?= date('Y') ?> Nestly (). All rights reserved.</p>
                 <div class="flex gap-8">
                     <a href="/cookie-policy" class="hover:text-white transition">Cookie Policy</a>
                     <a href="/security" class="hover:text-white transition">Security</a>

@@ -61,7 +61,7 @@ $this->title = 'Privacy Policy';
                 <div class="prose prose-lg prose-headings:font-bold prose-headings:text-dark prose-headings:tracking-tight prose-a:text-primary hover:prose-a:underline max-w-none text-dark/70 leading-relaxed">
                     
                     <div id="introduction" class="mb-12">
-                        <p class="lead text-2xl text-dark font-medium mb-8">At Nestly (operated by H-Web Technologies Limited), we take your privacy extremely seriously. This Privacy Policy outlines what data we collect through the platform, how we process it, and how your information is kept secure in compliance with the Nigeria Data Protection Act and other relevant regulations.</p>
+                        <p class="lead text-2xl text-dark font-medium mb-8">At Nestly (operated by ), we take your privacy extremely seriously. This Privacy Policy outlines what data we collect through the platform, how we process it, and how your information is kept secure in compliance with the Nigeria Data Protection Act and other relevant regulations.</p>
                         <div class="flex items-center gap-4 p-4 bg-primary/5 rounded-nestly border border-primary/10 mb-10 w-fit">
                             <span class="text-xs font-bold text-primary uppercase tracking-wider">Last Updated: May 2026</span>
                         </div>
@@ -173,7 +173,7 @@ $this->title = 'Privacy Policy';
                             </div>
                             <div>
                                 <h4 class="text-primary font-bold uppercase tracking-widest text-xs mb-2">Office Address</h4>
-                                <p class="text-lg font-bold">H-Web Technologies Limited, Lagos, Nigeria.</p>
+                                <p class="text-lg font-bold">, Lagos, Nigeria.</p>
                             </div>
                         </div>
                     </section>

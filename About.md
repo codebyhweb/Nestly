@@ -1,4 +1,4 @@
-Nestly (by H-Web Technologies Limited)
+Nestly
 
 Tagline: Rent safely. Live better.
 
@@ -106,12 +106,12 @@ Payment warnings
 Reporting system
 Verification badges
 🏗️ 6. SYSTEM ARCHITECTURE
-Tech Stack (H-Web Strength)
+Tech Stack (Our Strength)
 PHP / Laravel
 MySQL
 Bootstrap UI
 
-👉 Built by H-Web Technologies Limited (registered Nigerian company)
+👉 Built by  (registered Nigerian company)
 
 Core Database Tables
 users

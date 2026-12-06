@@ -38,7 +38,7 @@ $this->title = 'Escrow Terms & Conditions';
                 <div class="prose prose-lg prose-headings:font-bold prose-headings:text-dark prose-headings:tracking-tight prose-a:text-primary hover:prose-a:underline max-w-none text-dark/70 leading-relaxed">
                     
                     <div id="introduction" class="mb-12">
-                        <p class="lead text-2xl text-dark font-medium mb-8">Nestly operates an Escrow system to protect students and seekers from fraud. When you pay an inspection fee or deposit, the funds are held securely by Nestly (H-Web Technologies Limited) and are only released to the agent or landlord when specific conditions are met.</p>
+                        <p class="lead text-2xl text-dark font-medium mb-8">Nestly operates an Escrow system to protect students and seekers from fraud. When you pay an inspection fee or deposit, the funds are held securely by Nestly () and are only released to the agent or landlord when specific conditions are met.</p>
                         <div class="flex items-center gap-4 p-4 bg-primary/5 rounded-nestly border border-primary/10 mb-10 w-fit">
                             <span class="text-xs font-bold text-primary uppercase tracking-wider">Last Updated: May 2026</span>
                         </div>
